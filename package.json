@@ -1,0 +1,13 @@
+{
+  "name": "@ishwa-bharati/resume",
+  "version": "1.0.1",
+  "description": "Terminal version of E Bharati Patra's resume",
+  "bin": {
+    "resume": "./resume.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "boxen": "^7.1.1",
+    "chalk": "^5.3.0"
+  }
+}
